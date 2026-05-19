@@ -1,0 +1,14 @@
+Accuracy,Precision,Recall,F1-Score,Algorithm,Graph,Dataset
+0.9149,0.8832,0.9563,0.9183,Random Forest,Algorithm Comparison,
+0.9203,0.8928,0.9551,0.9229,SVM (Linear),Algorithm Comparison,
+0.9155,0.8867,0.9527,0.9185,KNN,Algorithm Comparison,
+0.9191,0.8935,0.9515,0.9216,XGBoost,Algorithm Comparison,
+0.8358,0.8037,0.8886,0.844,Random Forest,Dataset Impact,10K Prototype
+0.8364,0.8045,0.8886,0.8445,KNN,Dataset Impact,10K Prototype
+0.8182,0.7881,0.8705,0.8272,XGBoost,Dataset Impact,10K Prototype
+0.9175,0.915,0.9206,0.9178,Random Forest,Dataset Impact,100K Balanced
+0.9156,0.915,0.9163,0.9156,KNN,Dataset Impact,100K Balanced
+0.9193,0.9174,0.9216,0.9195,XGBoost,Dataset Impact,100K Balanced
+0.9711,0.9717,0.9706,0.9711,Random Forest,Dataset Impact,5.5L Unified
+0.9815,0.9804,0.9828,0.9816,KNN,Dataset Impact,5.5L Unified
+0.976,0.9778,0.9742,0.976,XGBoost,Dataset Impact,5.5L Unified
